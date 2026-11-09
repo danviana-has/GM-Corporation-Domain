@@ -1,242 +1,110 @@
 [
     {
         "type": "multiple",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "category": "Science &amp; Nature",
-        "question": "At what depth should you make a decompression stop, or safety stop, on a typical scuba dive?",
-        "correct_answer": "15 Feet / 5 Meters",
+        "question": "The &#039;Islets of Langerhans&#039; is found in which human organ?",
+        "correct_answer": "Pancreas",
         "incorrect_answers": [
-            "25 Feet / 7.5 Meters",
-            "50 Feet / 15 Meters",
-            "75 Feet / 23 Meters"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "What was the category of the 2005 hurricane, Hurricane Katrina, in the Saffir-Simpson hurricane wind scale?",
-        "correct_answer": "Category 5",
-        "incorrect_answers": [
-            "Category 1",
-            "Category 4",
-            "Category 2"
+            "Kidney",
+            "Liver",
+            "Brain"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Science &amp; Nature",
-        "question": "The element involved in making human blood red is which of the following?",
-        "correct_answer": "Iron",
+        "question": "Who is the chemical element Curium named after?",
+        "correct_answer": "Marie &amp; Pierre Curie",
         "incorrect_answers": [
-            "Copper",
-            "Iridium",
-            "Cobalt"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "In human biology, a circadium rhythm relates to a period of roughly how many hours?",
-        "correct_answer": "24",
-        "incorrect_answers": [
-            "8",
-            "16",
-            "32"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "How long is a light-year?",
-        "correct_answer": "9.461 Trillion Kilometres",
-        "incorrect_answers": [
-            "1 AU",
-            "105.40 Earth-years",
-            "501.2 Million Miles"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "The core of the Sun can reach which temperature?",
-        "correct_answer": "27&deg; Million F (15&deg; Million C)",
-        "incorrect_answers": [
-            "938,000&deg; F (521093.3&deg; C)",
-            "8&deg; Billion F (&deg;4.4 Billion C)",
-            "Absolute Zero (Both F and C)"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "What is the standard SI unit for luminous intensity?",
-        "correct_answer": "Candela",
-        "incorrect_answers": [
-            "Lumen",
-            "Faraday",
-            "Coulomb"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "What genetic disease is caused by having an extra Y chromosome (XYY)?",
-        "correct_answer": "Jacob&#039;s Syndrome",
-        "incorrect_answers": [
-            "Klinefelter&#039;s Syndrome",
-            "Turner&#039;s Syndrome",
-            "Down Syndrome"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "The Sun consists of mostly which two elements?",
-        "correct_answer": "Hydrogen &amp; Helium",
-        "incorrect_answers": [
-            "Hydrogen &amp; Nitrogen",
-            "Carbon &amp; Nitrogen",
-            "Carbon &amp; Helium"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "What stage of development do the majority of eukaryotic cells remain in for most of their life?",
-        "correct_answer": "Interphase",
-        "incorrect_answers": [
-            "Prophase",
-            "Stasis",
-            "Telophase"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "Which chemical element has the lowest boiling point?",
-        "correct_answer": "Helium",
-        "incorrect_answers": [
-            "Hydrogen",
-            "Neon",
-            "Nitrogen"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "What is the molecular formula of Ozone?",
-        "correct_answer": "O3",
-        "incorrect_answers": [
-            "C6H2O6",
-            "N2O",
-            "SO4"
+            "The Curiosity Rover",
+            "Curious George",
+            "Stephen Curry"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Science &amp; Nature",
-        "question": "The human heart has how many chambers?",
-        "correct_answer": "4",
+        "question": "What name is given to all baby marsupials?",
+        "correct_answer": "Joey",
         "incorrect_answers": [
+            "Calf",
+            "Pup",
+            "Cub"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "The human right lung has how many lobes?",
+        "correct_answer": "3",
+        "incorrect_answers": [
+            "4",
             "2",
-            "6",
-            "3"
+            "1"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "The medial meniscus forms which part of what joint in the human body?",
-        "correct_answer": "Knee",
+        "question": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
+        "correct_answer": "Uranus",
         "incorrect_answers": [
-            "Elbow",
-            "Ankle",
-            "Shoulder"
+            "Jupiter",
+            "Venus",
+            "Neptune"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "What is the unit of electrical capacitance?",
-        "correct_answer": "Farad",
+        "question": "What is the atomic number of Uranium ",
+        "correct_answer": "92",
         "incorrect_answers": [
-            "Gauss",
-            "Henry",
-            "Watt"
+            "235",
+            "17",
+            "167"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "What is the molecular formula of the active component of chili peppers(Capsaicin)?",
-        "correct_answer": "C18H27NO3",
+        "question": "Which of these is NOT a bone found in the human arm?",
+        "correct_answer": "Tibia",
         "incorrect_answers": [
-            "C21H23NO3",
-            "C6H4Cl2",
-            "C13H25NO4"
+            "Humerus",
+            "Ulna",
+            "Radius"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "What cell organelle is known as &quot;the powerhouse of the cell?&quot;",
-        "correct_answer": "Mitochondria",
+        "question": "What polymer is used to make CDs, safety goggles and riot shields?",
+        "correct_answer": "Polycarbonate",
         "incorrect_answers": [
-            "Nucleus",
-            "Golgi apparatus",
-            "Endoplasmic reticulum"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "Which of the following plastic is commonly used for window frames, gutters and drain pipes?",
-        "correct_answer": "Polyvinylchloride (PVC) ",
-        "incorrect_answers": [
-            "Polyethylene (PE)",
-            "Polypropylene (PP)",
-            "Polystyrene (PS)"
+            "Rubber",
+            "Nylon",
+            "Bakelite"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "Tetsuya Fujita was a scientist that developed the scale for which natural disaster?",
-        "correct_answer": "Tornadoes",
+        "question": "What was the first living creature in space?",
+        "correct_answer": "Fruit Flies ",
         "incorrect_answers": [
-            "Hurricanes",
-            "Earthquakes",
-            "Volcanoes"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "Gannymede is the largest moon of which planet?",
-        "correct_answer": "Jupiter",
-        "incorrect_answers": [
-            "Uranus",
-            "Neptune",
-            "Mars"
+            "Monkey",
+            "Dog",
+            "Mouse"
         ]
     },
     {
@@ -255,204 +123,36 @@
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?",
-        "correct_answer": "Cardiopulmonary resuscitation",
+        "question": "What part of the brain takes its name from the Greek for seahorse?",
+        "correct_answer": "Hippocampus",
         "incorrect_answers": [
-            "Chronic pain relief",
-            "Cancer pain release",
-            "Contraceptive prevalence rate"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "What is the half-life of Uranium-235?",
-        "correct_answer": "703,800,000 years",
-        "incorrect_answers": [
-            "4,300,400,000 years",
-            "1,260,900,000 years",
-            "Uranium-235 is a stable isotope"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Science &amp; Nature",
-        "question": "What does LASER stand for?",
-        "correct_answer": "Light amplification by stimulated emission of radiation",
-        "incorrect_answers": [
-            "Lite analysing by stereo ecorazer",
-            "Light amplifier by standby energy of radio",
-            "Life antimatter by standing entry of range"
+            "Cerebellum",
+            "Thalamus",
+            "Amygdala"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Science &amp; Nature",
-        "question": "Which of the following is considered classical conditioning?",
-        "correct_answer": "Pavlov&#039;s dog experiments",
+        "question": "What was the first organic compound to be synthesized from inorganic compounds?",
+        "correct_answer": "Urea",
         "incorrect_answers": [
-            "Skinner box experiment",
-            "Schr&ouml;dinger&#039;s cat experiment",
-            "Harlow&rsquo;s monkey experiments"
+            "Propane",
+            "Ethanol",
+            "Formaldehyde"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Science &amp; Nature",
-        "question": "Which of these Elements is a metalloid?",
-        "correct_answer": "Antimony",
+        "question": "How many laws of thermodynamics are there?",
+        "correct_answer": "Four",
         "incorrect_answers": [
-            "Tin",
-            "Bromine",
-            "Rubidium"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Science &amp; Nature",
-        "question": "71% of the Earth&#039;s surface is made up of",
-        "correct_answer": "Water",
-        "incorrect_answers": [
-            "Deserts",
-            "Continents",
-            "Forests"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Science &amp; Nature",
-        "question": "The medical term for the belly button is which of the following?",
-        "correct_answer": "Umbilicus",
-        "incorrect_answers": [
-            "Nevus",
-            "Nares",
-            "Paxillus"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "Who made the discovery of X-rays?",
-        "correct_answer": "Wilhelm Conrad R&ouml;ntgen",
-        "incorrect_answers": [
-            "Thomas Alva Edison",
-            "James Watt",
-            "Albert Einstein"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "Au on the Periodic Table refers to which element?",
-        "correct_answer": "Gold",
-        "incorrect_answers": [
-            "Silver",
-            "Oxygen",
-            "Nickel"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "What is considered the rarest form of color blindness?",
-        "correct_answer": "Blue",
-        "incorrect_answers": [
-            "Red",
-            "Green",
-            "Purple"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Science &amp; Nature",
-        "question": "What produces the green colour of most plant leaves?",
-        "correct_answer": "Chlorophyll",
-        "incorrect_answers": [
-            "Light refraction",
-            "Natural pigments",
-            "UV radiation"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "Folic acid is the synthetic form of which vitamin?",
-        "correct_answer": "Vitamin B",
-        "incorrect_answers": [
-            "Vitamin A",
-            "Vitamin C",
-            "Vitamin D"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "What is the chemical symbol for lead?",
-        "correct_answer": "Pb",
-        "incorrect_answers": [
-            "Ld",
-            "Le",
-            "Pm"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "Which of these is NOT a part of the structure of a typical neuron?",
-        "correct_answer": "Islets of Langerhans",
-        "incorrect_answers": [
-            "Node of Ranvier",
-            "Schwann cell",
-            "Myelin sheath"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Science &amp; Nature",
-        "question": "Burning which of these metals will produce a bright white flame?",
-        "correct_answer": "Magnesium",
-        "incorrect_answers": [
-            "Copper",
-            "Lithium",
-            "Lead"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Science &amp; Nature",
-        "question": "What is radiation measured in?",
-        "correct_answer": "Gray ",
-        "incorrect_answers": [
-            "Watt",
-            "Decibel",
-            "Kelvin"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Science &amp; Nature",
-        "question": "What is the official name of the star located closest to the North Celestial Pole?",
-        "correct_answer": "Polaris",
-        "incorrect_answers": [
-            "Eridanus",
-            "Gamma Cephei",
-            "Iota Cephei"
+            "Three",
+            "Two",
+            "Five"
         ]
     },
     {
@@ -469,38 +169,38 @@
     },
     {
         "type": "multiple",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "category": "Science &amp; Nature",
-        "question": "Which color cannot be produced in Roses, even through genetic alteration?",
-        "correct_answer": "Blue",
+        "question": "Which of these animals belongs in class Chondrichthyes?",
+        "correct_answer": "Great white shark",
         "incorrect_answers": [
-            "Black",
-            "Orange",
-            "Brown"
+            "Octopus",
+            "Killer whale",
+            "Catfish"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "Which of the following is NOT a passive electrical component?",
-        "correct_answer": "Transistor",
+        "question": "What is the mathematical formula of Ohm&#039;s law?",
+        "correct_answer": "V = I*R",
         "incorrect_answers": [
-            "Resistor",
-            "Capacitor",
-            "Inductor"
+            "I = V*R",
+            "R = V*I",
+            "V = I / R"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Science &amp; Nature",
-        "question": "What is the name for the auditory illusion of a note that seems to be rising infinitely?",
-        "correct_answer": "Shepard Tone",
+        "question": "&quot;The Big Bang Theory&quot; was first theorized by a priest of what religious ideology?",
+        "correct_answer": "Catholic",
         "incorrect_answers": [
-            "Glissandro Illusion",
-            "Fransen Effect",
-            "McGurck Effect"
+            "Christian",
+            "Jewish",
+            "Islamic"
         ]
     },
     {
@@ -519,6 +219,150 @@
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
+        "question": "What was the category of the 2005 hurricane, Hurricane Katrina, in the Saffir-Simpson hurricane wind scale?",
+        "correct_answer": "Category 5",
+        "incorrect_answers": [
+            "Category 1",
+            "Category 4",
+            "Category 2"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "The Sun consists of mostly which two elements?",
+        "correct_answer": "Hydrogen &amp; Helium",
+        "incorrect_answers": [
+            "Hydrogen &amp; Nitrogen",
+            "Carbon &amp; Nitrogen",
+            "Carbon &amp; Helium"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "A positron is an antiparticle of a what?",
+        "correct_answer": "Electron",
+        "incorrect_answers": [
+            "Neutron",
+            "Proton",
+            "Photon"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "What is the same in Celsius and Fahrenheit?",
+        "correct_answer": "-40",
+        "incorrect_answers": [
+            "32",
+            "-39",
+            "-42"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "On the Beaufort Scale of wind force, what wind name is given to number 8?",
+        "correct_answer": "Gale",
+        "incorrect_answers": [
+            "Storm",
+            "Hurricane",
+            "Breeze"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "What is the scientific name for the extinct hominin known as &quot;Lucy&quot;?",
+        "correct_answer": "Australopithecus Afarensis",
+        "incorrect_answers": [
+            "Australopithecus Africanus",
+            "Australopithecus Architeuthis",
+            "Australopithecus Antaris"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "The humerus, paired radius, and ulna come together to form what joint?",
+        "correct_answer": "Elbow",
+        "incorrect_answers": [
+            "Knee",
+            "Sholder",
+            "Ankle"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "When the Falcon Heavy was launched on it&#039;s test flight, what was the only part of the operation that failed?",
+        "correct_answer": "Center Core Landing",
+        "incorrect_answers": [
+            "Side Booster Landing",
+            "Deployment of Starman",
+            "Ignition and Liftoff"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "How many officially recognized dwarf planets in the solar system are named after Polynesian deities?",
+        "correct_answer": "2",
+        "incorrect_answers": [
+            "0",
+            "1",
+            "5"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "Which of the following is a major muscle of the back?",
+        "correct_answer": "Trapezius",
+        "incorrect_answers": [
+            "Trapezium",
+            "Trapezoid",
+            "Triquetrum"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "What is the colour of unoxidized blood?",
+        "correct_answer": "Red",
+        "incorrect_answers": [
+            "Blue",
+            "Purple",
+            "Green"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "Approximately how long is a year on Uranus?",
+        "correct_answer": "84 Earth years",
+        "incorrect_answers": [
+            "47 Earth years",
+            "62 Earth years",
+            "109 Earth years"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
         "question": "On the periodic table of elements, what is the symbol for Tin?",
         "correct_answer": "Sn",
         "incorrect_answers": [
@@ -529,38 +373,38 @@
     },
     {
         "type": "multiple",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "category": "Science &amp; Nature",
-        "question": "Approximately what percentage of Earth&#039;s atmosphere is Oxygen?",
-        "correct_answer": "21%",
+        "question": "In physics, conservation of energy and conservation of momentum are both consequences of which of the following?",
+        "correct_answer": "Noether&#039;s Theorem",
         "incorrect_answers": [
-            "54%",
-            "78%",
-            "7%"
+            "Bell&#039;s Theorem",
+            "Wick&#039;s Theorem",
+            "Carnot&#039;s Theorem"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
-        "correct_answer": "Uranus",
+        "question": "Myopia is the scientific term for which condition?",
+        "correct_answer": "Shortsightedness",
         "incorrect_answers": [
-            "Jupiter",
-            "Venus",
-            "Neptune"
+            "Farsightedness",
+            "Double Vision",
+            "Clouded Vision"
         ]
     },
     {
         "type": "multiple",
-        "difficulty": "easy",
+        "difficulty": "hard",
         "category": "Science &amp; Nature",
-        "question": "What is the primary addictive substance found in tobacco?",
-        "correct_answer": "Nicotine",
+        "question": "Which of the following is NOT a real element?",
+        "correct_answer": "Vitrainium",
         "incorrect_answers": [
-            "Cathinone",
-            "Ephedrine",
-            "Glaucine"
+            "Praseodymium",
+            "Hassium",
+            "Lutetium"
         ]
     },
     {
@@ -577,74 +421,242 @@
     },
     {
         "type": "multiple",
+        "difficulty": "easy",
+        "category": "Science &amp; Nature",
+        "question": "What is the elemental symbol for mercury?",
+        "correct_answer": "Hg",
+        "incorrect_answers": [
+            "Me",
+            "Mc",
+            "Hy"
+        ]
+    },
+    {
+        "type": "multiple",
         "difficulty": "medium",
         "category": "Science &amp; Nature",
-        "question": "An organism described as &quot;heliotropic&quot; has a tendancy to move towards which of these things?",
-        "correct_answer": "Light",
+        "question": "What is the standard SI unit for electric current?",
+        "correct_answer": "Ampere",
         "incorrect_answers": [
-            "Water",
-            "Trees",
-            "Pollen"
+            "Volt",
+            "Ohm",
+            "Watt"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Science &amp; Nature",
-        "question": "What is the chemical makeup of water?",
-        "correct_answer": "H20",
+        "question": "About what percentage of the Earth&#039;s surface is water? ",
+        "correct_answer": "70%",
         "incorrect_answers": [
-            "C12H6O2",
-            "CO2",
-            "H"
+            "30%",
+            "50%",
+            "90%"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "Which country first successfully farm-hatched and raised bluefin tuna in 1979?",
+        "correct_answer": "Japan",
+        "incorrect_answers": [
+            "France",
+            "USA",
+            "Philippines"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Science &amp; Nature",
+        "question": "The element involved in making human blood red is which of the following?",
+        "correct_answer": "Iron",
+        "incorrect_answers": [
+            "Copper",
+            "Iridium",
+            "Cobalt"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Science &amp; Nature",
+        "question": "What is the largest planet in the Solar System?",
+        "correct_answer": "Jupiter",
+        "incorrect_answers": [
+            "Saturn",
+            "Earth",
+            "Mars"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "How long is a light-year?",
+        "correct_answer": "9.461 Trillion Kilometres",
+        "incorrect_answers": [
+            "1 AU",
+            "105.40 Earth-years",
+            "501.2 Million Miles"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Science &amp; Nature",
+        "question": "What is the common name of the chemical compound &quot;dihydrogen monoxide&quot;?",
+        "correct_answer": "Water",
+        "incorrect_answers": [
+            "Methane",
+            "Ammonia ",
+            "Laughing Gas"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Science &amp; Nature",
+        "question": "Which of these bones is hardest to break?",
+        "correct_answer": "Femur",
+        "incorrect_answers": [
+            "Cranium",
+            "Humerus",
+            "Tibia"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "What cell organelle is known as &quot;the powerhouse of the cell?&quot;",
+        "correct_answer": "Mitochondria",
+        "incorrect_answers": [
+            "Nucleus",
+            "Golgi apparatus",
+            "Endoplasmic reticulum"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "How many legs is it biologically impossible for a centipede to have?",
+        "correct_answer": "100",
+        "incorrect_answers": [
+            "26",
+            "50",
+            "74"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "Which Landsat Satellite failed to reach orbit?",
+        "correct_answer": "Landsat 6",
+        "incorrect_answers": [
+            "Landsat 5",
+            "Landsat 4",
+            "Landsat 3"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "The medical condition osteoporosis affects which part of the body?",
+        "correct_answer": "Bones",
+        "incorrect_answers": [
+            "Skin",
+            "Brain",
+            "Heart"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Science &amp; Nature",
+        "question": "Coulrophobia is the irrational fear of what?",
+        "correct_answer": "Clowns",
+        "incorrect_answers": [
+            "Cemeteries",
+            "Needles",
+            "Tunnels"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Science &amp; Nature",
+        "question": "Which of these is a type of stretch/deep tendon reflex?",
+        "correct_answer": "Ankle jerk reflex",
+        "incorrect_answers": [
+            "Gag reflex",
+            "Pupillary light reflex",
+            "Scratch reflex"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "Which country has the abbreviation &quot;CH&quot;?",
+        "correct_answer": "Switzerland",
+        "incorrect_answers": [
+            "China",
+            "Canada",
+            "No Country"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "The White Cliffs of Dover is located in which country? ",
+        "correct_answer": "United Kingdom",
+        "incorrect_answers": [
+            "United States",
+            "Netherlands",
+            "Sweden"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Geography",
-        "question": "In 2012 the German-speaking microstate &quot;Liechtenstein&quot; in Central Europe had a population of how many inhabitants?",
-        "correct_answer": "36,600",
+        "question": "Which of these is NOT a province in China?",
+        "correct_answer": "Yangtze",
         "incorrect_answers": [
-            "2,400",
-            "90,000",
-            "323,400"
+            "Fujian",
+            "Sichuan",
+            "Guangdong"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Geography",
+        "question": "The Svalbard Archipelago is a dependency of which country?",
+        "correct_answer": "Norway",
+        "incorrect_answers": [
+            "Denmark",
+            "Iceland",
+            "Russia"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Geography",
-        "question": "What is the capital of Brazil?",
-        "correct_answer": "Brasilia",
+        "question": "What mountain range lines the border between Spain and France?",
+        "correct_answer": "Pyrenees",
         "incorrect_answers": [
-            "Rio de Janeiro",
-            "Sao Paolo",
-            "Curitiba"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Which one of these archipelagos are NOT a part of the United Kingdom?",
-        "correct_answer": "The Channel Islands ",
-        "incorrect_answers": [
-            "Orkney Islands",
-            "Isles of Scilly",
-            "Shetland Islands "
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "Which city is the biggest in Canada?",
-        "correct_answer": "Toronto",
-        "incorrect_answers": [
-            "Montreal",
-            "Vancouver",
-            "Ottawa"
+            "Alps",
+            "Carpathians",
+            "Urals"
         ]
     },
     {
@@ -661,86 +673,50 @@
     },
     {
         "type": "multiple",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "category": "Geography",
-        "question": "How many federal states does Germany have?",
-        "correct_answer": "16",
+        "question": "Which of these countries is the smallest by population?",
+        "correct_answer": "Norway",
         "incorrect_answers": [
-            "13",
-            "32",
-            "25"
+            "Slovakia",
+            "Finland",
+            "Hong Kong"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "On which continent is the country of Angola located?",
+        "correct_answer": "Africa",
+        "incorrect_answers": [
+            "South America",
+            "Europe",
+            "Asia"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Geography",
-        "question": "What is the name of the Canadian national anthem?",
-        "correct_answer": "O Canada",
+        "question": "What is the capital city of Bermuda?",
+        "correct_answer": "Hamilton",
         "incorrect_answers": [
-            "O Red Maple",
-            "Leaf-Spangled Banner",
-            "March of the Puck Drop"
+            "Santo Dominigo",
+            "San Juan",
+            "Havana"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Geography",
-        "question": "Where is Fort Marlborough located?",
-        "correct_answer": "Bengkulu",
+        "question": "Ouagadougou is the capital of which African country?",
+        "correct_answer": "Burkina Faso",
         "incorrect_answers": [
-            "Singapore",
-            "London",
-            "Dover"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Gibraltar, located just south of the Iberian peninsula, is a territory of which West Europe country?",
-        "correct_answer": "United Kingdom",
-        "incorrect_answers": [
-            "Spain",
-            "Portugal",
-            "France"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Where is Hadrian&#039;s Wall located?",
-        "correct_answer": "Carlisle, England",
-        "incorrect_answers": [
-            "Rome, Italy",
-            "Alexandria, Egypt",
-            "Dublin, Ireland"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "What is the capital of Seychelles?",
-        "correct_answer": "Victoria",
-        "incorrect_answers": [
-            "Luanda",
-            "N&#039;Djamena",
-            "Tripoli"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "Which small country is located between the borders of France and Spain?",
-        "correct_answer": "Andorra",
-        "incorrect_answers": [
-            "San Marino",
-            "Vatican City",
-            "Lichtenstein"
+            "Central African Republic",
+            "Senegal",
+            "Zambia"
         ]
     },
     {
@@ -759,312 +735,108 @@
         "type": "multiple",
         "difficulty": "hard",
         "category": "Geography",
-        "question": "Which of these countries is NOT a part of the Asian continent?",
-        "correct_answer": "Suriname",
+        "question": "What is the Finnish word for &quot;Finland&quot;?",
+        "correct_answer": "Suomi",
         "incorrect_answers": [
-            "Georgia",
-            "Russia",
-            "Singapore"
+            "Eesti",
+            "Magyarorsz&aacute;g",
+            "Sverige"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "Which city is the capital of Switzerland?",
+        "correct_answer": "Bern",
+        "incorrect_answers": [
+            "Z&uuml;rich",
+            "Frankfurt",
+            "Wien"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "What&#039;s the first National Park designated in the United States?",
+        "correct_answer": "Yellowstone",
+        "incorrect_answers": [
+            "Sequoia ",
+            "Yosemite",
+            "Rocky Mountain"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Geography",
-        "question": "Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?",
-        "correct_answer": "Atoll",
+        "question": "Which city is the capital of the United States of America?",
+        "correct_answer": "Washington D.C",
         "incorrect_answers": [
-            "Peninsula",
-            "Isthmus",
-            "Delta"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Bikini Atoll is in which country?",
-        "correct_answer": "Marshall Islands",
-        "incorrect_answers": [
-            "Fiji",
-            "Christmas Islands",
-            "Bahamas"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Which one of these countries borders with Poland?",
-        "correct_answer": "Lithuania",
-        "incorrect_answers": [
-            "France",
-            "Norway",
-            "Netherlands"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "The land mass of modern day Turkey is called what?",
-        "correct_answer": "Anatolia",
-        "incorrect_answers": [
-            "Ismuth of Ottoma",
-            "Ottoma",
-            "Ismuth of Anatolia"
+            "Seattle",
+            "Albany",
+            "Los Angeles"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Geography",
-        "question": "Which of these African countries list &quot;Spanish&quot; as an official language?",
-        "correct_answer": "Equatorial Guinea",
+        "question": "How many time zones does China have?",
+        "correct_answer": "1",
         "incorrect_answers": [
-            "Guinea",
-            "Cameroon",
-            "Angola"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "Which of the following languages does NOT use the Latin alphabet?",
-        "correct_answer": "Georgian",
-        "incorrect_answers": [
-            "Turkish",
-            "Swahili",
-            "Vietnamese"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Which German city is located on the River Isar?",
-        "correct_answer": "Munich",
-        "incorrect_answers": [
-            "Berlin",
-            "Hamburg",
-            "Dortmund"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "What is the smallest country in the world?",
-        "correct_answer": "Vatican City",
-        "incorrect_answers": [
-            "Maldives",
-            "Monaco",
-            "Malta"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "In which country is located the municipality of Arteijo?",
-        "correct_answer": "Spain",
-        "incorrect_answers": [
-            "Morocco",
-            "France",
-            "Belgium"
+            "3",
+            "4",
+            "2"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Geography",
-        "question": "What is the name of rocky region that spans most of eastern Canada?",
-        "correct_answer": "Canadian Shield",
+        "question": "What is the capital of Wisconsin, USA?",
+        "correct_answer": "Madison",
         "incorrect_answers": [
-            "Rocky Mountains",
-            "Appalachian Mountains",
-            "Himalayas"
+            "Milwaukee",
+            "Wisconsin Dells",
+            "Green Bay"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Geography",
-        "question": "What year is on the flag of the US state Wisconsin?",
-        "correct_answer": "1848",
+        "question": "What is the capital of Burkina Faso?",
+        "correct_answer": "Ouagadougou",
         "incorrect_answers": [
-            "1634",
-            "1783",
-            "1901"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "What is the only country in the world with a flag that doesn&#039;t have four right angles?",
-        "correct_answer": "Nepal",
-        "incorrect_answers": [
-            "Panama",
-            "Angola",
-            "Egypt"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Which country inside the United Kingdom does NOT appear on its flag, the Union Jack?",
-        "correct_answer": "Wales",
-        "incorrect_answers": [
-            "Scotland",
-            "Ireland",
-            "Isle of Wight"
+            "Yaound&eacute;",
+            "Yamoussoukro",
+            "Abidjan"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
         "category": "Geography",
-        "question": "The Svalbard Archipelago is a dependency of which country?",
-        "correct_answer": "Norway",
+        "question": "What North American tourist attraction is served by the &quot;Maid of the Mist&quot; tour company?",
+        "correct_answer": "Niagara Falls",
         "incorrect_answers": [
-            "Denmark",
-            "Iceland",
-            "Russia"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Geography",
-        "question": "What is the largest freshwater lake by volume?",
-        "correct_answer": "Lake Baikal",
-        "incorrect_answers": [
-            "Lake Superior",
-            "Lake Huron",
-            "Lake Michigan"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "Guyana is in which continent?",
-        "correct_answer": "South America",
-        "incorrect_answers": [
-            "Africa",
-            "North America",
-            "Asia"
+            "Whistler, British Columbia",
+            "Disney World",
+            "Yosemite National Park"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Geography",
-        "question": "What continent is the country Lesotho in?",
-        "correct_answer": "Africa",
+        "question": "Where is Hadrian&#039;s Wall located?",
+        "correct_answer": "Carlisle, England",
         "incorrect_answers": [
-            "Asia",
-            "South America",
-            "Europe"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "How many stars are featured on New Zealand&#039;s flag?",
-        "correct_answer": "4",
-        "incorrect_answers": [
-            "5",
-            "2",
-            "0"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "What state is the largest state of the United States of America?",
-        "correct_answer": "Alaska",
-        "incorrect_answers": [
-            "California",
-            "Texas",
-            "Washington"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Geography",
-        "question": "What is the capital of Suriname?",
-        "correct_answer": "Paramaribo",
-        "incorrect_answers": [
-            "Antananarivo",
-            "Tegucigalpa",
-            "Sucre"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "How many states are in Australia?",
-        "correct_answer": "6",
-        "incorrect_answers": [
-            "7",
-            "8",
-            "5"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "Which of these is NOT an Australian state or territory?",
-        "correct_answer": "Alberta",
-        "incorrect_answers": [
-            "New South Wales",
-            "Victoria",
-            "Queensland"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "The derisive acronym &quot;PIIGS&quot; refers to which of the following European countries and their economic statuses?",
-        "correct_answer": "Portugal, Ireland, Italy, Greece, Spain",
-        "incorrect_answers": [
-            "Poland, Iceland, Italy, Greece, Serbia",
-            "Poland, Iceland, Italy, Greenland, Spain",
-            "Portugal, Iceland, Ireland, Greece, Serbia"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "What is the largest Muslim country in the world?",
-        "correct_answer": "Indonesia",
-        "incorrect_answers": [
-            "Pakistan",
-            "Saudi Arabia",
-            "Iran"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "What African country has Portuguese as its official language?",
-        "correct_answer": "Mozambique",
-        "incorrect_answers": [
-            "Botswana",
-            "Gabon",
-            "Togo"
+            "Rome, Italy",
+            "Alexandria, Egypt",
+            "Dublin, Ireland"
         ]
     },
     {
@@ -1083,720 +855,348 @@
         "type": "multiple",
         "difficulty": "easy",
         "category": "Geography",
-        "question": "The Alps are a mountain range on which continent?",
-        "correct_answer": "Europe",
+        "question": "Which area of Eastern Europe is famous for its association with vampires?",
+        "correct_answer": "Transylvania",
         "incorrect_answers": [
-            "North America",
-            "Asia",
-            "Africa"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "What is the capital of Vietnam?",
-        "correct_answer": "Hanoi",
-        "incorrect_answers": [
-            "Da Nang",
-            "Hai Phong",
-            "Ho Chi Minh City"
+            "Silesia",
+            "Macedonia",
+            "Slovakia"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Geography",
-        "question": "Which continent is considered the largest and most populous continent in the world?",
-        "correct_answer": "Asia",
+        "question": "Which of these is the name of the largest city in the US state Tennessee?",
+        "correct_answer": "Memphis",
         "incorrect_answers": [
-            "Africa",
-            "Europe",
-            "North America"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Geography",
-        "question": "Which of these African regions does *not* directly border the Democratic Republic of The Congo?",
-        "correct_answer": "Sudan",
-        "incorrect_answers": [
-            "Central African Republic",
-            "Tanzania",
-            "Zambia"
+            "Thebes",
+            "Alexandria",
+            "Luxor"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
         "category": "Geography",
-        "question": "Which country claims ownership of the disputed state Kosovo?",
-        "correct_answer": "Serbia",
+        "question": "What is the name of the former country that was succeeded by countries such as Serbia, Croatia and Slovenia?",
+        "correct_answer": "Yugoslavia",
         "incorrect_answers": [
-            "Croatia",
-            "Albania",
-            "Macedonia"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Geography",
-        "question": "Which of the following countries is within the Eurozone but outside of the Schengen Area?",
-        "correct_answer": "Cyprus",
-        "incorrect_answers": [
-            "Malta",
-            "Greece",
-            "Portugal"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Geography",
-        "question": "Which is the largest freshwater lake in the world?",
-        "correct_answer": "Lake Superior ",
-        "incorrect_answers": [
-            "Caspian Sea",
-            "Lake Michigan",
-            "Lake Huron"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Geography",
-        "question": "What is the name of one of the Neo-Aramaic languages spoken by the Jewish population from Northwestern Iraq?",
-        "correct_answer": "Lishana Deni",
-        "incorrect_answers": [
-            "Hulaul&aacute;",
-            "Lishan Didan",
-            "Chaldean Neo-Aramaic"
+            "Czechoslovakia",
+            "Abkhazia",
+            "South Ossetia"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Geography",
-        "question": "Which country features a maple leaf on its flag?",
-        "correct_answer": "Canada",
+        "question": "Which of the following Japanese islands is the biggest?",
+        "correct_answer": "Honshu",
         "incorrect_answers": [
-            "Mexico",
-            "Brazil",
-            "India"
+            "Hokkaido",
+            "Shikoku",
+            "Kyushu"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
         "category": "Geography",
-        "question": "What name was historically used for the Turkish city currently known as Istanbul?",
-        "correct_answer": "Constantinople",
+        "question": "What is the largest country, by area, that has only one time zone?",
+        "correct_answer": "China",
         "incorrect_answers": [
-            "H&uuml;davendigar",
-            "S&ouml;ğ&uuml;t",
-            "Adrianople"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Between 1973 to 1990, what country was ruled by dictator Augusto Pinochet?",
-        "correct_answer": "Chile",
-        "incorrect_answers": [
-            "Ethiopia",
-            "Indonesia",
-            "Nicaragua"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Which of these is NOT one of Donald Trump&#039;s children?",
-        "correct_answer": "Julius",
-        "incorrect_answers": [
-            "Donald Jr.",
-            "Ivanka",
-            "Eric"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Politics",
-        "question": "Who was the 45th President of the United States?",
-        "correct_answer": "Donald Trump",
-        "incorrect_answers": [
-            "Barack Obama",
-            "Bill Clinton",
-            "George Bush"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Politics",
-        "question": "According to the United States Constitution, how old must a person be to be elected President of the United States?",
-        "correct_answer": "35",
-        "incorrect_answers": [
-            "30",
-            "40",
-            "45"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "What is centralism?",
-        "correct_answer": " Concentration of power and authority in a central organization.",
-        "incorrect_answers": [
-            "Conforming to one single common political agenda.",
-            "Remaining politically neutral.",
-            "The grey area in the spectrum of political left and right."
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "Starting from 2000, China banned manufacturing and sales of all video game consoles. On which year was this ban lifted?",
-        "correct_answer": "2015",
-        "incorrect_answers": [
-            "2012",
-            "2008",
-            "2017"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Who was elected leader of the UK Labour Party in September 2015?",
-        "correct_answer": "Jeremy Corbyn",
-        "incorrect_answers": [
-            "Ed Miliband",
-            "David Cameron",
-            "Theresa May"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "What was the personal nickname of the 40th Governor of the US State Louisiana, Huey Long?",
-        "correct_answer": "The Kingfish",
-        "incorrect_answers": [
-            "The Champ",
-            "The Hoot Owl",
-            "The Oracle"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "Which of these was an official candidate in the 2017 British General Election?",
-        "correct_answer": "Lord Buckethead",
-        "incorrect_answers": [
-            "James Francis",
-            "Robert Wimbledon",
-            "Sir Crumpetsby"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "What is former United States President Bill Clinton&#039;s full name?",
-        "correct_answer": "William Jefferson Clinton",
-        "incorrect_answers": [
-            "William Roosevelt Clinton",
-            "William Truman Clinton",
-            "William Lincoln Clinton"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Politics",
-        "question": "Who was South Africa&#039;s first Black President?",
-        "correct_answer": "Nelson Mandela",
-        "incorrect_answers": [
-            "Mangosuthu Buthelezi",
-            "Steve Biko ",
-            "Bishop Tutu"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "The 2014 movie &quot;The Raid 2: Berandal&quot; was mainly filmed in which Asian country?",
-        "correct_answer": "Indonesia",
-        "incorrect_answers": [
-            "Thailand",
-            "Brunei",
-            "Malaysia"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "Which major bank&#039;s collapse was notable as one of the causes of the Financal Crisis of 2008?",
-        "correct_answer": "Lehman Brothers",
-        "incorrect_answers": [
-            "HSBC",
-            "Barclays",
-            "Lloyds"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "Which letter do you need to have on a European driver license in order to ride any motorbikes?",
-        "correct_answer": "A",
-        "incorrect_answers": [
-            "X",
-            "D",
-            "B"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Which president erased the national debt of the United States?",
-        "correct_answer": "Andrew Jackson",
-        "incorrect_answers": [
-            "Ronald Reagan",
-            "John F. Kennedy",
-            "Franklin Roosevelt"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "What is the name of Niccol&ograve; Machiavelli&#039;s work that argued effective leaders needed to crush their opponents at all costs?",
-        "correct_answer": "The Prince",
-        "incorrect_answers": [
-            "The Rape of Lucrece",
-            "Will to Power",
-            "Love&#039;s Labours Lost"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Which of the following Argentinian presidents was elected in 2015?",
-        "correct_answer": "Mauricio Macri",
-        "incorrect_answers": [
-            "Cristina Fernandez de Kirchner",
-            "Nestor Kirchner",
-            "Juan Domingo Peron"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Due to the Nagoya Resolution, China agreed to allow Taiwan to compete separately in international sporting events under what name?",
-        "correct_answer": "Chinese Taipei",
-        "incorrect_answers": [
-            "Chinese Taiwan",
-            "Republic of Taiwan",
-            "Republic of Taipei "
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Which United Nations principal organ has been suspended since 1994?",
-        "correct_answer": "Trusteeship Council",
-        "incorrect_answers": [
-            "Secretariat",
-            "General Assembly",
-            "Economic and Social Council"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Who succeeded Joseph Stalin as General Secretary of the Communist Party of the Soviet Union?",
-        "correct_answer": "Nikita Khrushchev",
-        "incorrect_answers": [
-            "Leonid Brezhnev",
-            "Mikhail Gorbachev",
-            "Boris Yeltsin"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "Who is the only US president to serve two non-consecutive terms in office?",
-        "correct_answer": "Grover Cleveland",
-        "incorrect_answers": [
-            "James K. Polk",
-            "Franklin D. Roosevelt",
-            "Thomas Jefferson"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "What country saw a world record 315 million voters turn out for elections on May 20, 1991?",
-        "correct_answer": "India",
-        "incorrect_answers": [
-            "United States of America",
-            "Soviet Union",
-            "Poland"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "What year did Gerald Ford Become President?",
-        "correct_answer": "1974",
-        "incorrect_answers": [
-            "1977",
-            "1973",
-            "1969"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Politics",
-        "question": "What candidate won the 2012 US Presidential Election?",
-        "correct_answer": "Barack Obama",
-        "incorrect_answers": [
-            "Mitt Romney",
-            "Bob Hope",
-            "Ross Perot"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Before 2016, in which other year did Donald Trump run for President?",
-        "correct_answer": "2000",
-        "incorrect_answers": [
-            "2012",
-            "1988",
-            "2008"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "Which nation joined NATO as its 29th member in 2017?",
-        "correct_answer": "Montenegro",
-        "incorrect_answers": [
-            "Estonia",
-            "Andorra",
-            "Iceland"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "What are the first names of the first father and son pair that were both Prime Ministers of Canada?",
-        "correct_answer": "Justin and Pierre",
-        "incorrect_answers": [
-            "John and Louis",
-            "Brian and Justin",
-            "Brian and Pierre"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Politics",
-        "question": "The largest consumer market in 2015 was...",
-        "correct_answer": "The United States of America",
-        "incorrect_answers": [
-            "Germany",
-            "Japan",
-            "United Kingdom"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "What is the primary purpose of the Fourth Amendment to the US Constitution?",
-        "correct_answer": "Preventing unreasonable searches and seizures",
-        "incorrect_answers": [
-            "Preventing cruel and unusual punishments",
-            "Protecting against imprisonment without due process of law",
-            "Protecting the right to keep and bear arms"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "In United States history, how many vice presidents did Franklin D. Roosevelt have during his time in office as president?",
-        "correct_answer": "3",
-        "incorrect_answers": [
-            "1",
-            "2",
-            "0"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "What year did the effort to deploy the Common Core State Standards (CCSS) in the US begin?",
-        "correct_answer": "2009",
-        "incorrect_answers": [
-            "2012",
-            "2006",
-            "1997"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "Which of the following United States senators is known for performing a 24-hour long filibuster?",
-        "correct_answer": "Strom Thurmond",
-        "incorrect_answers": [
-            "Roy Blunt",
-            "John Barrasso",
-            "Chuck Schumer"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Politics",
-        "question": "Whose 2016 presidential campaign slogan was &quot;Make America Great Again&quot;?",
-        "correct_answer": "Donald Trump",
-        "incorrect_answers": [
-            "Ted Cruz",
-            "Marco Rubio",
-            "Bernie Sanders"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "&quot;Yes, America Can!&quot; was this United States politician&#039;s de facto campaign slogan in 2004.",
-        "correct_answer": "George W. Bush",
-        "incorrect_answers": [
-            "John Kerry",
-            "Barack Obama",
-            "Al Gore"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "hard",
-        "category": "Politics",
-        "question": "In June 2017, Saudi Arabia and Egypt broke off ties with which country over its supposed support for terrorism?",
-        "correct_answer": "Qatar",
-        "incorrect_answers": [
-            "Bahrain",
-            "United States of America",
+            "Canada",
+            "India",
             "Russia"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
-        "category": "Politics",
-        "question": "Who was the only president to not be in office in Washington D.C?",
-        "correct_answer": "George Washington",
+        "category": "Geography",
+        "question": "Which islands below have been claimed by both Japan and Russia?",
+        "correct_answer": "Kuril Islands",
         "incorrect_answers": [
-            "Abraham Lincoln",
-            "Richard Nixon",
-            "Thomas Jefferson"
+            "Paracel Islands",
+            "Chagos Islands",
+            "Spratly Islands"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
-        "category": "Politics",
-        "question": "Who is one of the co-princes of Andorra?",
-        "correct_answer": "The president of France",
+        "category": "Geography",
+        "question": "What is the capital of Greenland?",
+        "correct_answer": "Nuuk",
         "incorrect_answers": [
-            "The monarch of the UK",
-            "The Pope",
-            "No-one (the position is vacant)"
+            "Sisimiut",
+            "Narsaq",
+            "Maniitsoq"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
-        "category": "Politics",
-        "question": "Which US state was the first to allow women to vote in 1869?",
-        "correct_answer": "Wyoming",
+        "category": "Geography",
+        "question": "What is Canada&#039;s largest island?",
+        "correct_answer": "Baffin Island",
         "incorrect_answers": [
-            "California",
-            "Delaware",
-            "Virginia"
+            "Prince Edward Island",
+            "Vancouver Island",
+            "Newfoundland"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "The land mass of modern day Turkey is called what?",
+        "correct_answer": "Anatolia",
+        "incorrect_answers": [
+            "Ismuth of Ottoma",
+            "Ottoma",
+            "Ismuth of Anatolia"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "How many countries are larger than Australia?",
+        "correct_answer": "5",
+        "incorrect_answers": [
+            "4",
+            "3",
+            "6"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "What continent is the country Lesotho in?",
+        "correct_answer": "Africa",
+        "incorrect_answers": [
+            "Asia",
+            "South America",
+            "Europe"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
-        "category": "Politics",
-        "question": "Former United States President Bill Clinton famously played which instrument?",
-        "correct_answer": "Saxophone",
+        "category": "Geography",
+        "question": "The country of Belize borders which country?",
+        "correct_answer": "Guatemala",
         "incorrect_answers": [
-            "Baritone horn",
-            "Piano",
-            "Violin"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Who became Prime Minister of the United Kingdom in July 2016?",
-        "correct_answer": "Theresa May",
-        "incorrect_answers": [
-            "Boris Johnson",
-            "David Cameron",
-            "Tony Blair"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Who was the 40th President of the USA?",
-        "correct_answer": "Ronald Reagan",
-        "incorrect_answers": [
-            "Jimmy Carter",
-            "Bill Clinton",
-            "Richard Nixon"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "medium",
-        "category": "Politics",
-        "question": "Who was the British Prime Minister at the outbreak of the Second World War?",
-        "correct_answer": "Neville Chamberlain",
-        "incorrect_answers": [
-            "Clement Attlee",
-            "Winston Churchill",
-            "Stanley Baldwin"
-        ]
-    },
-    {
-        "type": "multiple",
-        "difficulty": "easy",
-        "category": "Politics",
-        "question": "How many people are in the U.S. House of Representatives?",
-        "correct_answer": "435",
-        "incorrect_answers": [
-            "260",
-            "415",
-            "50"
+            "Laos",
+            "Per&uacute;",
+            "Kenya"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "hard",
-        "category": "Politics",
-        "question": "Which Native American tribe/nation requires at least one half blood quantum (equivalent to one parent) to be eligible for membership?",
-        "correct_answer": "Yomba Shoshone Tribe",
+        "category": "Geography",
+        "question": "What is the land connecting North America and South America?",
+        "correct_answer": "Isthmus of Panama",
         "incorrect_answers": [
-            "Standing Rock Sioux Tribe",
-            "Kiowa Tribe of Oklahoma",
-            "Pawnee Nation of Oklahoma"
+            "Isthmus of Suez",
+            "Urals",
+            "Australasia"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
-        "category": "Politics",
-        "question": "Which U.S. president is said to have had the longest beard?",
-        "correct_answer": "Rutherford B. Hayes",
+        "category": "Geography",
+        "question": "What is the capital city of the U.S. state of Texas?",
+        "correct_answer": "Austin",
         "incorrect_answers": [
-            "Zachary Taylor",
-            "John Quincy Adams",
-            "James A. Garfield"
+            "Dallas",
+            "Houston",
+            "San Antonio"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Geography",
+        "question": "The Suez Canal is located in which African country?",
+        "correct_answer": "Egypt",
+        "incorrect_answers": [
+            "Libya",
+            "Ghana",
+            "Nigeria"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Geography",
+        "question": "Where would you find the &quot;Spanish Steps&quot;?",
+        "correct_answer": "Rome, Italy",
+        "incorrect_answers": [
+            "Barcelona, Spain",
+            "Berlin, Germany",
+            "London, England"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
-        "category": "Politics",
-        "question": "Before 2011, &quot;True Capitalist Radio&quot; was known by a different name. What was that name?",
-        "correct_answer": "True Conservative Radio",
+        "category": "Geography",
+        "question": "What is the capital of Chile?",
+        "correct_answer": "Santiago",
         "incorrect_answers": [
-            "True Republican Radio",
-            "Texan Capitalist Radio",
-            "United Capitalists"
+            "Valpara&iacute;so",
+            "Copiap&oacute;",
+            "Antofagasta"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
-        "category": "Politics",
-        "question": "Which city is the seat of government of the Netherlands?",
-        "correct_answer": "The Hague",
+        "category": "Geography",
+        "question": "How many rivers are in Saudi Arabia?",
+        "correct_answer": "0",
         "incorrect_answers": [
+            "1",
+            "2",
+            "3"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "Which Oceanian nation is known in Māori as Aotearoa?",
+        "correct_answer": "New Zealand",
+        "incorrect_answers": [
+            "Australia",
+            "Solomon Islands",
+            "New Caledonia"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Geography",
+        "question": "Llanfair&shy;pwllgwyngyll&shy;gogery&shy;chwyrn&shy;drobwll&shy;llan&shy;tysilio&shy;gogo&shy;goch is located on which Welsh island?",
+        "correct_answer": "Anglesey",
+        "incorrect_answers": [
+            "Barry",
+            "Bardsey",
+            "Caldey"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Geography",
+        "question": "Which European city has the highest mileage of canals in the world?",
+        "correct_answer": "Birmingham",
+        "incorrect_answers": [
+            "Venice",
             "Amsterdam",
-            "Utrecht",
-            "Rotterdam"
+            "Berlin"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
-        "category": "Politics",
-        "question": "Which former US president was nicknamed &quot;Teddy&quot; after he refused to shoot a defenseless black bear?",
-        "correct_answer": "Theodore Roosevelt",
+        "category": "Geography",
+        "question": "What is the Polish city known to Germans as Danzig?",
+        "correct_answer": "Gdańsk",
         "incorrect_answers": [
-            "Woodrow Wilson",
-            "James F. Fielder",
-            "Andrew Jackson"
+            "Warsaw",
+            "Zakopane",
+            "Poznań"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "easy",
-        "category": "Politics",
-        "question": "Which of the following Pacific Islander countries is ruled by a constitutional monarchy?",
-        "correct_answer": "Tonga",
+        "category": "Geography",
+        "question": "What is the capital of South Korea?",
+        "correct_answer": "Seoul",
         "incorrect_answers": [
-            "Palau",
-            "Fiji",
-            "Kiribati"
+            "Pyongyang",
+            "Taegu",
+            "Kitakyushu"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Geography",
+        "question": "Which of these African countries displays a gun on their flag?",
+        "correct_answer": "Mozambique",
+        "incorrect_answers": [
+            "Uganda",
+            "Ethiopia",
+            "Nigeria"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Geography",
+        "question": "What is the county seat of King County, Washington?",
+        "correct_answer": "Seattle",
+        "incorrect_answers": [
+            "Bellevue",
+            "Enumclaw",
+            "Skykomish"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Geography",
+        "question": "The Space Needle is located in which city?",
+        "correct_answer": "Seattle",
+        "incorrect_answers": [
+            "Los Angles",
+            "Toronto",
+            "Vancouver"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Geography",
+        "question": "The body of the Egyptian Sphinx was based on which animal?",
+        "correct_answer": "Lion",
+        "incorrect_answers": [
+            "Bull",
+            "Horse",
+            "Dog"
         ]
     },
     {
         "type": "multiple",
         "difficulty": "medium",
-        "category": "Politics",
-        "question": "The Watergate Scandal occured in what year?",
-        "correct_answer": "1972",
+        "category": "Geography",
+        "question": "What is the capital of the State of Washington, United States?",
+        "correct_answer": "Olympia",
         "incorrect_answers": [
-            "1973",
-            "1974",
-            "1971"
+            "Washington D.C.",
+            "Seattle",
+            "Yukon"
+        ]
+    },
+    {
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Geography",
+        "question": "Which of the following Inuit languages was the FIRST to use a unique writing system not based on the Latin alphabet?",
+        "correct_answer": "Inuktitut",
+        "incorrect_answers": [
+            "Inuinnaqtun",
+            "Greenlandic",
+            "Inupiat"
         ]
     }
 ]
